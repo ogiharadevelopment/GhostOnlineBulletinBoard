@@ -1,0 +1,8 @@
+{
+  "description": {
+    "message": "Add bulletin board-style comments to any website"
+  },
+  "default_title": {
+    "message": "Open Ghost Online Bulletin Board settings"
+  }
+}
